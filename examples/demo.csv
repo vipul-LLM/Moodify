@@ -1,0 +1,14 @@
+track_id,track_name,artists,track_genre,valence,energy,popularity,danceability,acousticness
+demo01,Demo Happy A,Demo Artist A,demo-pop,0.8,0.75,70,0.7,0.3
+demo02,Demo Happy B,Demo Artist B,demo-pop,0.85,0.72,65,0.72,0.32
+demo03,Demo Sad A,Demo Artist C,demo-acoustic,0.2,0.25,55,0.35,0.75
+demo04,Demo Sad B,Demo Artist D,demo-acoustic,0.12,0.3,62,0.3,0.8
+demo05,Demo Calm A,Demo Artist E,demo-acoustic,0.6,0.2,50,0.4,0.8
+demo06,Demo Calm B,Demo Artist F,demo-acoustic,0.58,0.17,45,0.42,0.82
+demo07,Demo Energetic A,Demo Artist G,demo-rock,0.6,0.9,80,0.75,0.2
+demo08,Demo Energetic B,Demo Artist H,demo-rock,0.65,0.95,85,0.77,0.22
+demo09,Demo Neutral,Demo Artist I,demo-pop,0.5,0.5,30,0.5,0.5
+demo10,Demo Low,Demo Artist J,demo-acoustic,0.0,0.0,10,0.0,0.9
+demo11,Demo Bright,Demo Artist K,demo-pop,1.0,1.0,95,0.85,0.1
+demo01,Demo Duplicate,Demo Artist A,demo-rock,0.8,0.75,70,0.7,0.3
+demo12,Demo Invalid,Demo Artist L,demo-pop,1.5,0.4,0,0.5,0.5

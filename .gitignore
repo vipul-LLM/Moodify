@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+dataset.csv
+data/
+.ipynb_checkpoints/
+moodify-library*.json
+.streamlit/secrets.toml
+.env
+*.sqlite
+*.db
